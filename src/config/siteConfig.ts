@@ -4,6 +4,7 @@
  * Replace placeholder URLs, photography, videos, opening hours,
  * payment integrations, and delivery settings here in one place.
  */
+import { resolveAsset } from '../utils/assetResolver';
 
 export interface PriceBracket {
   id: string;
@@ -14,30 +15,30 @@ export interface PriceBracket {
 
 export const MEDIA_PLACEHOLDERS = {
   // Replace with custom campaign photography or video asset URL when ready
-  HERO_IMAGE_PLACEHOLDER: '/images/VcM9jfCC-Diamond-jewelry-on-silk-fabric-82c3aaaa.jpg',
+  HERO_IMAGE_PLACEHOLDER: resolveAsset('VcM9jfCC-Diamond-jewelry-on-silk-fabric-82c3aaaa.jpg'),
   HERO_VIDEO_PLACEHOLDER: '', // Optional MP4/WebM URL; falls back to HERO_IMAGE_PLACEHOLDER when empty
 
   // Editorial & Storefront Imagery
-  CRAFTSMANSHIP_IMAGE_PLACEHOLDER: '/images/9HZkNm8F-Jeweler-adjusting-diamond-ring-745f42a1.jpg',
-  LAB_GROWN_IMAGE_PLACEHOLDER: '/images/Hf7r1YwK-Diamonds-and-ring-on-stone-b823cead.jpg',
-  STORE_IMAGE_PLACEHOLDER: '/images/6cZP4pTS-Clients-seated-at-jewelry-consul-b76d4705.jpg',
-  BLOG_IMAGE_PLACEHOLDER: '/images/35sdVpGC-Diamond-ring-sketches-on-workbench-d56bcc9c.jpg',
+  CRAFTSMANSHIP_IMAGE_PLACEHOLDER: resolveAsset('9HZkNm8F-Jeweler-adjusting-diamond-ring-745f42a1.jpg'),
+  LAB_GROWN_IMAGE_PLACEHOLDER: resolveAsset('Hf7r1YwK-Diamonds-and-ring-on-stone-b823cead.jpg'),
+  STORE_IMAGE_PLACEHOLDER: resolveAsset('6cZP4pTS-Clients-seated-at-jewelry-consul-b76d4705.jpg'),
+  BLOG_IMAGE_PLACEHOLDER: resolveAsset('35sdVpGC-Diamond-ring-sketches-on-workbench-d56bcc9c.jpg'),
 
   // Product Studio Photography Slots
   PRODUCT_IMAGE_PLACEHOLDER: {
-    solitaire: '/src/assets/images/product_solitaire_ring_1795648779553.jpg',
-    halo: '/src/assets/images/product_halo_ring_1795648779595.jpg',
-    trilogy: '/src/assets/images/product_trilogy_emerald_ring_1795648779894.jpg',
-    pendant: '/src/assets/images/product_diamond_pendant_1795648780662.jpg',
-    braceletEarrings: '/src/assets/images/product_bracelet_earrings_1795648781058.jpg',
-    eternityToiMoi: '/src/assets/images/product_eternity_toi_moi_1795648782128.jpg',
-    flowerInvisible: '/src/assets/images/product_flower_diamond_ring_1795648807207.jpg',
+    solitaire: resolveAsset('product_solitaire_ring_1795648779553.jpg'),
+    halo: resolveAsset('product_halo_ring_1795648779595.jpg'),
+    trilogy: resolveAsset('product_trilogy_emerald_ring_1795648779894.jpg'),
+    pendant: resolveAsset('product_diamond_pendant_1795648780662.jpg'),
+    braceletEarrings: resolveAsset('product_bracelet_earrings_1795648781058.jpg'),
+    eternityToiMoi: resolveAsset('product_eternity_toi_moi_1795648782128.jpg'),
+    flowerInvisible: resolveAsset('product_flower_diamond_ring_1795648807207.jpg'),
   },
 
   PRODUCT_GALLERY_PLACEHOLDER: [
-    '/src/assets/images/product_solitaire_ring_1795648779553.jpg',
-    '/src/assets/images/lab_grown_editorial_1795648778938.jpg',
-    '/src/assets/images/craftsmanship_atelier_1795648779083.jpg',
+    resolveAsset('product_solitaire_ring_1795648779553.jpg'),
+    resolveAsset('lab_grown_editorial_1795648778938.jpg'),
+    resolveAsset('craftsmanship_atelier_1795648779083.jpg'),
   ],
 } as const;
 

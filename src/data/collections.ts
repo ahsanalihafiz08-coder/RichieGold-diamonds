@@ -1,4 +1,5 @@
 import { MEDIA_PLACEHOLDERS } from '../config/siteConfig';
+import { resolveAsset } from '../utils/assetResolver';
 
 export type OriginType = 'Natural' | 'Lab Grown';
 
@@ -167,49 +168,49 @@ export const ENGAGEMENT_STYLES: EngagementStyleCardItem[] = [
     label: 'Solitaire',
     name: 'Solitaire Rings',
     subtitle: 'Pure focus on a single center diamond',
-    image: '/images/LdkZ5QmV-Emerald-cut-ring-on-limestone-su-7e6c4a83.jpg',
+    image: resolveAsset('LdkZ5QmV-Emerald-cut-ring-on-limestone-su-7e6c4a83.jpg'),
     queryStyle: 'Solitaire Rings',
   },
   {
     label: 'Halo',
     name: 'Halo Rings',
     subtitle: 'Framed by a delicate circle of pavé brilliance',
-    image: '/images/1FdBP66-Diamond-halo-ring-on-pedestal-b9c464b8.jpg',
+    image: resolveAsset('1FdBP66-Diamond-halo-ring-on-pedestal-b9c464b8.jpg'),
     queryStyle: 'Halo Rings',
   },
   {
     label: 'Side Stone',
     name: 'Side-Stone Rings',
     subtitle: 'Accent diamonds along a sculpted shoulder',
-    image: '/images/mrQPfKQ1-Gold-diamond-ring-on-block-37bbd0ed.jpg',
+    image: resolveAsset('mrQPfKQ1-Gold-diamond-ring-on-block-37bbd0ed.jpg'),
     queryStyle: 'Side-Stone Rings',
   },
   {
     label: 'Trilogy',
     name: 'Trilogy Rings',
     subtitle: 'Three stones symbolising past, present, and future',
-    image: '/images/hJdtmDSw-Three-stone-diamond-engagement-ring-64ee822e.jpg',
+    image: resolveAsset('hJdtmDSw-Three-stone-diamond-engagement-ring-64ee822e.jpg'),
     queryStyle: 'Trilogy Rings',
   },
   {
     label: 'Under Halo',
     name: 'Under-Halo Rings',
     subtitle: 'A discreet collar of diamonds beneath the crown',
-    image: '/images/Hfnr6bgS-Diamond-ring-on-pedestal-150e41f3.jpg',
+    image: resolveAsset('Hfnr6bgS-Diamond-ring-on-pedestal-150e41f3.jpg'),
     queryStyle: 'Under-Halo Rings',
   },
   {
     label: 'Toi-et-Moi',
     name: 'Toi et Moi Rings',
     subtitle: 'Two complementary cuts united in one setting',
-    image: '/images/qLKrxnGJ-Platinum-Toi-et-Moi-ring-cf3852d7.jpg',
+    image: resolveAsset('qLKrxnGJ-Platinum-Toi-et-Moi-ring-cf3852d7.jpg'),
     queryStyle: 'Toi et Moi Rings',
   },
   {
     label: 'Gemstone',
     name: 'Gemstone Rings',
     subtitle: 'Rich precious colour balanced with diamond fire',
-    image: '/images/G4JGcmxJ-Sapphire-engagement-ring-on-block-85294aa4.jpg',
+    image: resolveAsset('G4JGcmxJ-Sapphire-engagement-ring-on-block-85294aa4.jpg'),
     queryStyle: 'Gemstone Rings',
   },
 ];
@@ -226,25 +227,25 @@ export const SHOP_BY_CATEGORY_ITEMS: ShopCategoryItem[] = [
     slug: 'rings',
     title: 'Rings',
     subtitle: 'Solitaires, eternity bands, and sculptural gold rings',
-    image: '/images/gZ64dknD-Diamond-eternity-bands-on-pedestal-976f3307.jpg',
+    image: resolveAsset('gZ64dknD-Diamond-eternity-bands-on-pedestal-976f3307.jpg'),
   },
   {
     slug: 'pendants',
     title: 'Pendants',
     subtitle: 'Luminous solitaire drops and fine 18k gold chains',
-    image: '/images/GQFJccLf-Heart-shaped-diamond-pendant-nec-8201f493.jpg',
+    image: resolveAsset('GQFJccLf-Heart-shaped-diamond-pendant-nec-8201f493.jpg'),
   },
   {
     slug: 'earrings',
     title: 'Earrings',
     subtitle: 'Precision-matched studs and graceful diamond drops',
-    image: '/images/hRs1PQMb-Diamond-hoop-earrings-on-pedestal-d610cc05.jpg',
+    image: resolveAsset('hRs1PQMb-Diamond-hoop-earrings-on-pedestal-d610cc05.jpg'),
   },
   {
     slug: 'bracelets',
     title: 'Bracelets',
     subtitle: 'Fluid tennis bracelets and articulated wristwear',
-    image: '/images/hxhJ1JZH-Gold-bangle-on-stone-pedestal-a3c768bc.jpg',
+    image: resolveAsset('hxhJ1JZH-Gold-bangle-on-stone-pedestal-a3c768bc.jpg'),
   },
 ];
 

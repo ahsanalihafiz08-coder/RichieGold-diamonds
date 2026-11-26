@@ -16,7 +16,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
   return (
     <article className="group flex flex-col bg-[#F6F0E6] border border-[#DDD0BE] rounded-2xl overflow-hidden transition-all duration-200 hover:-translate-y-0.5 hover:border-[#241914] hover:shadow-[0_10px_28px_rgba(36,25,20,0.06)] active:scale-[0.985] active:bg-[#EFE6D8]">
       {/* Compact Image Frame */}
-      <div className="relative aspect-[4/3] overflow-hidden bg-[#EFE6D8]">
+      <div className="relative aspect-[4/3] overflow-hidden bg-[#F6F0E6]">
         <Link
           to={`/product/${product.slug}`}
           className="block w-full h-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#241914]"
@@ -26,7 +26,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
             src={product.mainImage}
             alt={`${product.name} — ${product.origin} ${product.diamondShape} diamond`}
             fallbackTitle={product.name}
-            className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+            className="w-full h-full object-cover scale-[1.01] transition-transform duration-500 group-hover:scale-[1.04]"
           />
         </Link>
 

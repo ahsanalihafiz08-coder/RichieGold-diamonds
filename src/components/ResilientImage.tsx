@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Diamond } from 'lucide-react';
+import { resolveAsset } from '../utils/assetResolver';
 
 interface ResilientImageProps {
   src: string;
@@ -16,15 +17,16 @@ export const ResilientImage: React.FC<ResilientImageProps> = ({
   loading = 'eager',
   fallbackTitle,
 }) => {
+  const normalizedSrc = resolveAsset(src);
   const [retryCount, setRetryCount] = useState(0);
   const [hasError, setHasError] = useState(false);
 
   useEffect(() => {
     setRetryCount(0);
     setHasError(false);
-  }, [src]);
+  }, [normalizedSrc]);
 
-  if (hasError || !src) {
+  if (hasError || !normalizedSrc) {
     return (
       <div
         className={`flex flex-col items-center justify-center bg-[#EBE0D0] text-[#635143] p-6 text-center ${className}`}
@@ -41,8 +43,8 @@ export const ResilientImage: React.FC<ResilientImageProps> = ({
 
   const resolvedSrc =
     retryCount > 0
-      ? `${src}${src.includes('?') ? '&' : '?'}r=${retryCount}`
-      : src;
+      ? `${normalizedSrc}${normalizedSrc.includes('?') ? '&' : '?'}r=${retryCount}`
+      : normalizedSrc;
 
   return (
     <img
@@ -57,7 +59,7 @@ export const ResilientImage: React.FC<ResilientImageProps> = ({
           setHasError(true);
         }
       }}
-      className={`transform-gpu ${className}`}
+      className={`block ${className}`}
     />
   );
 };

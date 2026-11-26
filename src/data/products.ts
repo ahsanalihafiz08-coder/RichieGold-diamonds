@@ -1,5 +1,6 @@
 import { MEDIA_PLACEHOLDERS, SITE_CONFIG } from '../config/siteConfig';
 import { DiamondShape, EngagementStyle, OriginType } from './collections';
+import { resolveAsset } from '../utils/assetResolver';
 
 export type MetalOption = (typeof SITE_CONFIG.metals)[number];
 
@@ -2235,6 +2236,8 @@ const RAW_PRODUCTS: Product[] = [
 
 export const DEMO_PRODUCTS: Product[] = RAW_PRODUCTS.map((p, idx, arr) => ({
   ...p,
+  mainImage: resolveAsset(p.mainImage),
+  additionalImages: p.additionalImages.map((img) => resolveAsset(img)),
   relatedProductIds: [
     arr[(idx + 1) % arr.length].id,
     arr[(idx + 2) % arr.length].id,

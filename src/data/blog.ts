@@ -1,4 +1,4 @@
-import { MEDIA_PLACEHOLDERS } from '../config/siteConfig';
+import { resolveAsset } from '../utils/assetResolver';
 
 export interface BlogArticle {
   id: string;
@@ -14,7 +14,7 @@ export interface BlogArticle {
   relatedSlugs: string[];
 }
 
-export const BLOG_ARTICLES: BlogArticle[] = [
+const RAW_BLOG_ARTICLES: BlogArticle[] = [
   {
     id: 'blog-1',
     slug: 'from-hand-drawn-sketch-to-ring-blueprint',
@@ -142,3 +142,8 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     ],
   },
 ];
+
+export const BLOG_ARTICLES: BlogArticle[] = RAW_BLOG_ARTICLES.map((article) => ({
+  ...article,
+  image: resolveAsset(article.image),
+}));
