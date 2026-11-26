@@ -1,0 +1,1225 @@
+MASTER BUILD PROMPT — RICHIEGOLD&DIAMONDS
+
+Luxury Fine Jewellery E-Commerce Website & Shopping Experience
+
+Act as a world-class luxury e-commerce UI/UX designer, senior frontend engineer, and full-stack web application developer. Your task is to design and build a complete, premium, production-quality, fully responsive jewellery e-commerce website for RichieGold&Diamonds, based in Dubai, United Arab Emirates.
+
+Do not create just a static landing page or a visual mockup. Build a complete, interactive shopping experience with functional navigation, product discovery, filtering, sorting, product detail pages, wishlist, shopping cart, and appointment enquiry functionality.
+
+The final result must feel like an established international luxury diamond and fine jewellery brand.
+
+---
+
+1. BRAND & BUSINESS INFORMATION
+
+Brand Name: RichieGold&Diamonds
+
+Business Category: Luxury Jewellery Store
+
+Location: Dubai, United Arab Emirates
+
+Business Address:
+Old Baladiya Street 3a, Sector, Dubai, United Arab Emirates
+
+Contact / WhatsApp:
++971 50 109 3943
+
+Website Language: English
+
+Currency: AED (United Arab Emirates Dirham)
+
+Optional content slots to populate later:
+
+- Custom jewellery product photography.
+- Custom jewellery videos.
+- Google Maps location URL.
+- Instagram profile URL.
+- Facebook profile URL.
+- TikTok profile URL.
+
+Keep these external links and media sources inside one clearly labelled configuration area so they can easily be replaced later.
+
+Do not invent business opening hours, certifications, product specifications, customer reviews, or social media URLs. Use editable placeholders wherever real information has not been supplied.
+
+---
+
+2. DESIGN DIRECTION & VISUAL IDENTITY
+
+Create an exceptionally elegant, sophisticated, warm, editorial luxury jewellery storefront.
+
+The design should communicate:
+
+- Fine jewellery craftsmanship.
+- Diamond expertise.
+- Premium quality.
+- Timeless elegance.
+- Trust and authenticity.
+- Modern luxury shopping.
+- Personalised jewellery experiences.
+
+Visual inspiration: High-end international jewellery boutiques and premium editorial e-commerce websites.
+
+Do not copy another brand's exact design.
+
+Colour Palette
+
+Use this exact visual direction:
+
+1. Warm Ivory / Cream — Primary website background.
+2. Deep Espresso / Dark Brown — Primary buttons, footer, important accents and headings.
+3. Soft Champagne Beige / Taupe — Secondary surfaces, product cards, borders and subtle highlights.
+
+Use carefully balanced shades of these three colour families.
+
+IMPORTANT:
+
+- Avoid pure black backgrounds.
+- Avoid blue.
+- Avoid bright neon colours.
+- Avoid excessive gradients.
+- Avoid overly saturated gold effects.
+- Maintain a refined and consistent luxury appearance.
+
+Typography
+
+Use an elegant editorial serif font for:
+
+- Main headlines.
+- Section headings.
+- Collection titles.
+- Product names.
+
+Use a modern, clean sans-serif font for:
+
+- Navigation.
+- Buttons.
+- Product specifications.
+- Descriptions.
+- Filters.
+- Forms.
+
+Typography must be beautifully balanced, readable and responsive.
+
+Overall Layout
+
+- Mobile-first development.
+- Fully responsive desktop, tablet and mobile layouts.
+- Generous but controlled whitespace.
+- High-quality jewellery imagery.
+- Beautiful product grids.
+- Subtle borders and refined card treatments.
+- Smooth transitions.
+- Consistent spacing.
+- Proper image aspect ratios.
+- Premium editorial compositions.
+
+Never create unnecessary blank spaces or excessively tall sections.
+
+---
+
+3. GLOBAL HEADER & NAVIGATION
+
+Build a premium, clean navigation system.
+
+Announcement Bar
+
+At the top, display a slim announcement bar:
+
+"Complimentary insured delivery across the UAE | Express dispatch in 1–3 business days"
+
+Use a small elegant text treatment and subtle background contrast.
+
+Do not guarantee same-day dispatch unless confirmed by the business. Keep delivery messaging editable.
+
+Main Header
+
+Desktop layout:
+
+- Left: Hamburger menu.
+- Next: Search icon.
+- Centre: RichieGold&Diamonds logo/wordmark.
+- Right: Wishlist icon with live counter.
+- Right: Shopping bag icon with live cart counter.
+
+Mobile layout:
+
+- Left: Hamburger menu.
+- Centre: RichieGold&Diamonds wordmark.
+- Right: Search and shopping bag icons.
+- Wishlist accessible through navigation or header without overcrowding.
+
+Make the header sticky when scrolling, with a subtle background and elegant transition.
+
+Navigation Menu
+
+Create a beautiful full-height or spacious slide-out navigation drawer.
+
+Include:
+
+- Ready to Ship.
+- Engagement Rings.
+- Natural Jewellery.
+- Lab-Grown Jewellery.
+- Pendants.
+- Earrings.
+- Bracelets.
+- Blog.
+- Contact.
+- Book an Appointment.
+
+Include expandable subcategories.
+
+All menu items must navigate to their appropriate collection pages.
+
+---
+
+4. HERO & JEWELLERY FINDER SECTION
+
+Create an impactful luxury hero section.
+
+Main headline:
+
+"Find the jewellery made for this moment."
+
+Supporting text:
+
+"Discover timeless diamonds and beautifully crafted jewellery, thoughtfully selected for life's most meaningful moments."
+
+Primary CTA:
+
+"FIND MY JEWELLERY"
+
+Secondary CTA:
+
+"EXPLORE COLLECTIONS"
+
+Hero design:
+
+- Large editorial jewellery image or video placeholder.
+- Refined typography.
+- Carefully positioned text.
+- Beautiful image crop.
+- Soft ivory background.
+- Responsive composition.
+
+Use a replaceable media placeholder for custom jewellery photography and videos.
+
+Certification & Trust Indicators
+
+Create a refined horizontal trust strip displaying:
+
+- GIA.
+- HRD.
+- IGI.
+
+IMPORTANT: These must be presented as certification-related references or placeholders, not as claims that every product is certified by these organisations. Only show a specific certification against a product when verified.
+
+Customer Rating
+
+Create an editable customer rating component.
+
+Use a placeholder until the actual rating and review count are provided. Never invent review statistics.
+
+---
+
+5. ENGAGEMENT RING STYLE DISCOVERY
+
+Section heading:
+
+"Find Your Perfect Engagement Ring"
+
+Supporting text:
+
+"Discover a style that tells your story."
+
+Add an elegant two-option toggle:
+
+- NATURAL
+- LAB GROWN
+
+When users switch between these options, update the relevant collection data and product cards.
+
+Create beautiful image-based style cards for:
+
+1. Solitaire Rings.
+2. Halo Rings.
+3. Side-Stone Rings.
+4. Trilogy Rings.
+5. Under-Halo Rings.
+6. Toi et Moi Rings.
+7. Gemstone Rings.
+8. Eternity Rings.
+
+Design requirements:
+
+- High-quality square or portrait jewellery imagery.
+- Consistent card dimensions.
+- Elegant category names.
+- Minimal hover animations.
+- Entire card clickable.
+- Proper mobile grid layout.
+
+Clicking a card opens the corresponding collection page with appropriate filters applied.
+
+---
+
+6. SHOP BY CATEGORY
+
+Heading:
+
+"Explore Our Collections"
+
+Supporting text:
+
+"Timeless designs, exceptional details and jewellery for every occasion."
+
+Add NATURAL / LAB GROWN toggle functionality.
+
+Display the following category cards:
+
+1. Rings.
+2. Engagement Rings.
+3. Wedding & Eternity Rings.
+4. Pendants.
+5. Earrings.
+6. Bracelets.
+7. Gemstone Rings.
+8. Flower Rings.
+9. Invisible Diamond Rings.
+
+Layout:
+
+- Three columns on suitable desktop screens.
+- Two columns on tablets.
+- Two columns or a refined single-column arrangement on smaller phones, depending on available width.
+
+Each card includes:
+
+- Large jewellery image.
+- Category name.
+- Small descriptive subtitle.
+
+Do not overcrowd cards with buttons.
+
+Clicking a card opens its relevant collection.
+
+---
+
+7. FIND YOUR PERFECT CUT / SHAPE
+
+Heading:
+
+"Every Shape Has Its Own Story"
+
+Supporting text:
+
+"Discover the cut that reflects your individual style."
+
+Create a premium diamond cut discovery grid with NATURAL / LAB GROWN switching.
+
+Include:
+
+- Round.
+- Oval.
+- Emerald.
+- Pear.
+- Radiant.
+- Princess.
+- Marquise.
+- Heart.
+- Cushion.
+
+Each card should feature:
+
+- Diamond shape visual or product photograph.
+- Shape name.
+- Short description.
+- Interactive selection.
+
+When selected, open a collection filtered by the selected diamond shape.
+
+Use accurate shape representations. Do not use random gemstone pictures as substitutes for diamond cut diagrams.
+
+---
+
+8. READY TO SHIP BANNER & PRODUCT SHOWCASE
+
+Create an editorial promotional banner.
+
+Headline:
+
+"Beautifully Chosen. Ready to Ship."
+
+Description:
+
+"Discover exceptional jewellery pieces selected and prepared for a seamless shopping experience."
+
+Trust highlights:
+
+- Insured Delivery.
+- Secure Packaging.
+- Certification Details Where Applicable.
+
+CTA:
+
+"SHOP READY TO SHIP"
+
+Below the banner, display a featured product grid.
+
+Product card requirements:
+
+- Product image.
+- Availability or delivery tag.
+- Wishlist heart icon.
+- Natural / Lab Grown badge.
+- Product name.
+- Price in AED.
+- Quick-view option.
+
+Product cards should have elegant image ratios and consistent spacing.
+
+Use sample products with clearly identified demonstration data until actual inventory is connected.
+
+Never invent genuine availability or certification claims.
+
+---
+
+9. EDITORIAL & CRAFTSMANSHIP FEATURE
+
+Create a visually rich editorial section showcasing the brand's craftsmanship.
+
+Headline:
+
+"The Art of Timeless Jewellery"
+
+Description:
+
+"Every exceptional piece begins with an appreciation for beauty, precision and detail. Discover jewellery designed to become part of your most treasured moments."
+
+Layout:
+
+- Large image on one side.
+- Editorial heading and description on the other.
+- Optional secondary image.
+- Elegant CTA: "DISCOVER OUR STORY".
+
+Use replaceable photography/video placeholders.
+
+The section should feel like a luxury jewellery magazine.
+
+---
+
+10. CUSTOMER FAVOURITES & LAB-GROWN COLLECTION
+
+Create a premium featured collection section.
+
+Heading:
+
+"Pieces to Treasure Forever"
+
+Supporting text:
+
+"Explore jewellery loved for its timeless beauty and exceptional design."
+
+Display:
+
+- Best-selling products.
+- Featured engagement rings.
+- Diamond pendants.
+- Earrings.
+- Bracelets.
+
+Include a dedicated lab-grown editorial feature.
+
+Headline:
+
+"Discover the Beauty of Lab-Grown Diamonds"
+
+Description:
+
+"Explore beautifully crafted lab-grown diamond jewellery, offering another way to celebrate exceptional design and personal style."
+
+Highlight:
+
+- Modern diamond innovation.
+- Exceptional visual beauty.
+- Different budget possibilities.
+- Distinctive jewellery designs.
+
+CTA:
+
+"DISCOVER LAB GROWN"
+
+Natural and lab-grown products must remain clearly labelled.
+
+---
+
+11. BESPOKE JEWELLERY PROCESS
+
+Create a premium section titled:
+
+"One of a Kind. Made for You."
+
+Supporting text:
+
+"Bring your vision to life with a personalised jewellery experience, thoughtfully guided from the first conversation to the finished creation."
+
+Display four steps:
+
+STEP 01 — PERSONAL CONSULTATION
+Discuss your ideas, preferred style, budget, gemstone and design requirements.
+
+STEP 02 — 3D CAD DESIGN
+Explore your proposed design through detailed visual concepts and approve the final direction.
+
+STEP 03 — HANDCRAFTED CREATION
+Your bespoke jewellery design moves into the creation process in Dubai.
+
+STEP 04 — FINAL PRESENTATION
+Receive your finished piece with appropriate documentation, packaging and care guidance.
+
+CTA:
+
+"START YOUR BESPOKE JOURNEY"
+
+Create a functional appointment/enquiry form with:
+
+- Full name.
+- Email address.
+- WhatsApp number.
+- Jewellery type.
+- Natural / Lab Grown preference.
+- Preferred metal.
+- Budget range.
+- Description of desired design.
+- Preferred appointment date.
+- Additional message.
+
+Include form validation and a clear submission success state.
+
+Do not pretend that a form has been submitted to a real business backend if no backend integration exists. Use a clearly labelled demo submission state until connected.
+
+---
+
+12. STORE LOCATION & CONTACT
+
+Heading:
+
+"Visit RichieGold&Diamonds"
+
+Display:
+
+Address:
+Old Baladiya Street 3a, Sector, Dubai, United Arab Emirates
+
+Contact:
++971 50 109 3943
+
+WhatsApp:
++971 50 109 3943
+
+Operating Hours:
+Use an editable placeholder until confirmed.
+
+Include:
+
+- Store location image placeholder.
+- Google Maps embed/link placeholder.
+- Get Directions button.
+- Call Now button.
+- WhatsApp button.
+
+Google Maps URL must be stored in a configuration variable for later replacement.
+
+WhatsApp functionality:
+Use the number +971501093943 in the WhatsApp link.
+
+The floating WhatsApp button should appear on every page, fixed at the bottom-right.
+
+Use an elegant circular WhatsApp icon with a subtle hover effect.
+
+---
+
+13. BLOG & JEWELLERY INSIGHTS
+
+Heading:
+
+"Stories, Knowledge & Inspiration"
+
+Create a refined editorial article grid.
+
+Example article topics:
+
+1. "How to Choose the Perfect Engagement Ring"
+2. "Understanding Natural and Lab-Grown Diamonds"
+3. "A Guide to Diamond Cuts and Shapes"
+4. "Choosing the Right Gold Colour for Your Jewellery"
+5. "How to Care for Your Diamond Jewellery"
+6. "The Meaning Behind Timeless Jewellery Gifts"
+
+Each article card includes:
+
+- Image placeholder.
+- Article date placeholder.
+- Article title.
+- Short excerpt.
+- READ MORE link.
+
+Create individual article detail pages with:
+
+- Hero image.
+- Title.
+- Date.
+- Article content.
+- Related articles.
+
+Use clearly labelled sample article content until actual editorial material is supplied.
+
+---
+
+14. FOOTER DESIGN
+
+Create a premium deep espresso footer with cream typography.
+
+Include:
+
+Brand
+
+RichieGold&Diamonds
+
+Short description:
+
+"Discover timeless fine jewellery, beautifully considered diamonds and meaningful designs for life's most memorable moments."
+
+Collections
+
+- Ready to Ship.
+- Engagement Rings.
+- Natural Jewellery.
+- Lab-Grown Jewellery.
+- Rings.
+- Pendants.
+- Earrings.
+- Bracelets.
+
+Service & Information
+
+- About Us.
+- Bespoke Jewellery.
+- Jewellery Care.
+- Delivery Information.
+- Returns & Exchanges.
+- FAQs.
+- Contact Us.
+
+Visit Us
+
+- Dubai, United Arab Emirates.
+- Old Baladiya Street 3a, Sector.
+- +971 50 109 3943.
+- WhatsApp Us.
+- Book an Appointment.
+
+Social Media
+
+Create icons and editable link placeholders for:
+
+- Instagram.
+- Facebook.
+- TikTok.
+
+Trust & Payment
+
+Create visually consistent placeholder areas for:
+
+- Applicable certification references.
+- Secure payment.
+- Visa.
+- Mastercard.
+- Apple Pay.
+- Other supported payment methods.
+
+Only display payment methods that are actually supported by the configured payment provider.
+
+Legal Links
+
+- Privacy Policy.
+- Terms & Conditions.
+- Shipping Policy.
+- Returns Policy.
+
+Create a clean copyright line:
+
+"© 2026 RichieGold&Diamonds. All Rights Reserved."
+
+On mobile, convert footer navigation columns into compact expandable accordions.
+
+---
+
+15. PRODUCT COLLECTION / SHOPPING PAGES
+
+Build fully functional collection pages for all jewellery categories.
+
+Every collection page should include:
+
+- Breadcrumb navigation.
+- Collection title.
+- Short description.
+- Collection banner image placeholder.
+- Product count.
+- Filter button.
+- Sort dropdown.
+- Responsive product grid.
+
+Filtering Drawer
+
+Create a smooth slide-in filter drawer.
+
+Include the following filter groups:
+
+CARAT WEIGHT:
+
+- 0.20 CT – 0.50 CT.
+- 0.51 CT – 1.50 CT.
+- 1.50 CT – 3.00 CT.
+- 3.01 CT +.
+
+MATERIAL:
+
+- Gold.
+- Rose Gold.
+- White Gold.
+- Platinum.
+
+CATEGORY:
+
+- Rings.
+- Engagement Rings.
+- Pendants.
+- Earrings.
+- Bracelets.
+- Gemstone Rings.
+
+SHAPE / CUT:
+
+- Round.
+- Oval.
+- Emerald.
+- Pear.
+- Radiant.
+- Princess.
+- Marquise.
+- Heart.
+- Cushion.
+
+PRICE:
+
+- Under AED 2,000.
+- AED 2,000–5,000.
+- AED 5,000–10,000.
+- AED 10,000–20,000.
+- AED 20,000+.
+
+Make price brackets editable.
+
+Additional options:
+
+- Natural.
+- Lab Grown.
+
+Filter actions:
+
+- CLEAR ALL.
+- SHOW ALL PRODUCTS.
+
+All filters must genuinely update the visible product results.
+
+Sorting
+
+Provide:
+
+- Featured.
+- Most Relevant.
+- Best Selling.
+- Alphabetically A–Z.
+- Alphabetically Z–A.
+- Price: Low to High.
+- Price: High to Low.
+- Date: Old to New.
+- Date: New to Old.
+
+Sorting must work against the actual product data.
+
+Product Cards
+
+Every product card should have:
+
+- Product image.
+- Availability/delivery tag where verified.
+- Wishlist heart.
+- Natural/Lab Grown label.
+- Product title.
+- AED price.
+- Optional compare-at price if genuine.
+- Quick-view functionality.
+
+Cards must be clickable and navigate to the correct product detail page.
+
+---
+
+16. PRODUCT DETAIL PAGE
+
+Create a complete luxury product detail page for every product.
+
+Breadcrumbs
+
+Example:
+
+Home / Engagement Rings / Solitaire Rings / Product Name
+
+Product Gallery
+
+- Large main product image.
+- Multiple thumbnail images.
+- Clickable image thumbnails.
+- Smooth image switching.
+- Optional 360-degree viewing placeholder.
+- Full-screen image viewing.
+
+Use proper image placeholders for all angles.
+
+Product Information
+
+Display:
+
+- Product name.
+- Price in AED.
+- Natural or Lab Grown label.
+- Availability.
+- Product description.
+- Product reference/SKU placeholder.
+
+Variant Selectors
+
+RING SIZE:
+Provide a selectable ring size option with configurable sizes.
+
+METAL:
+
+- Yellow Gold.
+- Rose Gold.
+- White Gold.
+- Platinum.
+
+Selections must update the selected variant state.
+
+Do not display invented inventory or variant pricing.
+
+Delivery Information
+
+Show an editable delivery estimate and availability notice.
+
+Purchase Actions
+
+- ADD TO CART.
+- BUY IT NOW.
+- ADD TO WISHLIST.
+- BOOK AN APPOINTMENT.
+
+Buttons must be interactive.
+
+Product Specifications
+
+Create expandable accordion panels:
+
+1. DESCRIPTION.
+2. CENTER STONE / DIAMOND DETAILS.
+3. METAL & WEIGHT DETAILS.
+4. DESIGN DETAILS.
+5. CERTIFICATION.
+6. JEWELLERY CARE & MAINTENANCE.
+
+Specifications should be populated from product data. Missing information should be marked as unavailable or left out rather than fabricated.
+
+Related Products
+
+Section title:
+
+"You May Also Like"
+
+Show relevant related product cards and a BACK TO COLLECTION link.
+
+---
+
+17. SHOPPING CART & CHECKOUT
+
+Implement a working client-side shopping cart.
+
+Cart features:
+
+- Add products.
+- Remove products.
+- Change quantities.
+- Select ring size and metal variant.
+- Display product thumbnails.
+- Calculate subtotals.
+- Display total in AED.
+- Continue shopping.
+- Proceed to checkout.
+
+Cart counter must update immediately.
+
+Persist cart state across page navigation and refreshes using local storage.
+
+Checkout
+
+Create a clean multi-step checkout interface.
+
+STEP 1 — CUSTOMER DETAILS
+
+- Full name.
+- Email.
+- Phone / WhatsApp.
+
+STEP 2 — DELIVERY DETAILS
+
+- UAE address.
+- City.
+- Postal code if applicable.
+- Delivery instructions.
+
+STEP 3 — ORDER SUMMARY
+
+- Products.
+- Quantities.
+- Selected variants.
+- Subtotal.
+- Shipping.
+- Total.
+
+STEP 4 — PAYMENT
+
+Create a payment integration-ready interface.
+
+IMPORTANT:
+Do not simulate real payment processing or claim payment success without a properly configured payment gateway.
+
+Use a clearly labelled checkout demo mode until a secure payment provider is connected.
+
+Include order confirmation UI for demo orders.
+
+---
+
+18. WISHLIST FUNCTIONALITY
+
+Create a fully functional wishlist.
+
+Users must be able to:
+
+- Add products to wishlist.
+- Remove products.
+- View saved products.
+- Navigate to product detail pages.
+- Move products to cart.
+
+Wishlist counter updates instantly.
+
+Persist wishlist data using local storage.
+
+If the wishlist is empty, show a beautifully designed empty state with an EXPLORE COLLECTIONS CTA.
+
+---
+
+19. SEARCH EXPERIENCE
+
+Create a responsive search overlay.
+
+Include:
+
+- Search input.
+- Product name search.
+- Category search.
+- Diamond shape search.
+- Natural/Lab Grown search.
+- Suggested collections.
+- Matching product results.
+
+Search must work against the product data.
+
+Include a clean no-results state.
+
+On mobile, use a full-screen search panel.
+
+---
+
+20. FLOATING UTILITY CONTROLS
+
+WhatsApp Button
+
+Fixed bottom-right.
+
+Number:
++971 50 109 3943
+
+Use a working WhatsApp link with a prefilled message:
+
+"Hello RichieGold&Diamonds, I would like to enquire about your jewellery collections."
+
+Language & Currency Selector
+
+Fixed bottom-left as a compact pill.
+
+Default:
+English | AED
+
+Make the component visually elegant and easy to use.
+
+Keep the structure ready for future currency and language expansion, but do not present unimplemented translations or conversion rates as functional.
+
+---
+
+21. TECHNICAL ARCHITECTURE & DEVELOPMENT
+
+Build this as a complete, maintainable web application.
+
+Preferred stack:
+
+- React.
+- TypeScript.
+- Modern CSS or Tailwind CSS.
+- React Router or an equivalent lightweight routing solution.
+- Lucide icons or an equivalent lightweight icon library.
+
+Use the technology supported by Google AI Studio Build and ensure the application runs correctly in its Preview environment.
+
+Code Organisation
+
+Separate the application into reusable components:
+
+- Header.
+- Navigation Drawer.
+- Hero.
+- Category Grid.
+- Engagement Styles.
+- Diamond Shapes.
+- Product Card.
+- Product Grid.
+- Filter Drawer.
+- Sort Controls.
+- Product Gallery.
+- Product Detail.
+- Cart.
+- Checkout.
+- Wishlist.
+- Search.
+- Appointment Form.
+- Blog.
+- Footer.
+- WhatsApp Button.
+
+Keep product information in a central, structured data file.
+
+Keep business contact information, social links, map links, delivery settings and media placeholders in a central configuration file.
+
+Avoid duplicated code and unnecessary dependencies.
+
+Product Data Structure
+
+Each product should support:
+
+- Unique ID.
+- Product name.
+- Slug.
+- Category.
+- Collection.
+- Natural/Lab Grown classification.
+- Price in AED.
+- Description.
+- Main image.
+- Additional images.
+- Available metals.
+- Available ring sizes.
+- Carat weight.
+- Diamond shape.
+- Diamond details.
+- Metal details.
+- Weight.
+- Certification information.
+- SKU.
+- Availability.
+- Delivery estimate.
+- Featured status.
+- Best-selling status.
+- Related product IDs.
+
+Make it easy to replace demo products with actual inventory later.
+
+Media Placeholder System
+
+Create clearly labelled replaceable media slots.
+
+Examples:
+
+- HERO_IMAGE_PLACEHOLDER.
+- HERO_VIDEO_PLACEHOLDER.
+- PRODUCT_IMAGE_PLACEHOLDER.
+- PRODUCT_GALLERY_PLACEHOLDER.
+- STORE_IMAGE_PLACEHOLDER.
+- CRAFTSMANSHIP_IMAGE_PLACEHOLDER.
+- BLOG_IMAGE_PLACEHOLDER.
+
+Use attractive temporary jewellery visuals when available.
+
+Ensure images:
+
+- Preserve aspect ratio.
+- Use appropriate object-fit.
+- Load lazily below the fold.
+- Avoid stretching.
+- Have consistent card proportions.
+- Include descriptive alt text.
+
+Never allow broken image links to destroy the layout. Use elegant fallback imagery.
+
+---
+
+22. PERFORMANCE & RESPONSIVENESS REQUIREMENTS
+
+This is extremely important.
+
+The website must perform smoothly on ordinary Android mobile phones as well as desktop computers.
+
+Prioritise:
+
+- Fast initial page loading.
+- Lightweight components.
+- Efficient rendering.
+- Minimal JavaScript.
+- Optimised images.
+- Lazy loading.
+- Responsive image sizing.
+- Smooth scrolling.
+- Minimal layout shifts.
+- Efficient state management.
+
+Avoid:
+
+- Heavy 3D libraries.
+- Excessive animation libraries.
+- Unnecessary background videos.
+- Continuous complex animations.
+- Large blocking scripts.
+- Excessive component re-rendering.
+- Unnecessary API requests.
+
+Animations should be subtle and performance-friendly.
+
+Use CSS transitions and transforms wherever possible.
+
+Respect reduced-motion accessibility preferences.
+
+Mobile Requirements
+
+Test and optimise:
+
+- 320px.
+- 360px.
+- 375px.
+- 390px.
+- 414px.
+- 768px.
+- 1024px.
+- 1440px and wider.
+
+Ensure:
+
+- No horizontal overflow.
+- No overlapping buttons.
+- No clipped product images.
+- No broken navigation.
+- No oversized headings.
+- No excessive hero whitespace.
+- No footer overflow.
+- No sticky header conflicts.
+- No inaccessible mobile controls.
+
+---
+
+23. FUNCTIONALITY & QUALITY ASSURANCE
+
+Before completing the build, verify all major interactions.
+
+Checklist:
+
+1. Header navigation works.
+2. Navigation drawer opens and closes.
+3. Every category opens the correct collection.
+4. Natural/Lab Grown toggles update content.
+5. Engagement styles navigate correctly.
+6. Diamond shapes apply the correct filter.
+7. Product filtering works.
+8. Product sorting works.
+9. Product search works.
+10. Product cards open the correct detail pages.
+11. Product image gallery works.
+12. Metal selection works.
+13. Ring-size selection works.
+14. Add to Cart works.
+15. Cart quantity updates work.
+16. Cart totals calculate correctly.
+17. Wishlist add/remove works.
+18. Wishlist counter updates.
+19. Cart counter updates.
+20. Cart and wishlist persist after refresh.
+21. Appointment form validates input.
+22. WhatsApp links open correctly.
+23. Phone links work on mobile.
+24. Search overlay works.
+25. Checkout demo flow works without pretending to process real payments.
+26. All footer links work.
+27. Responsive layouts work at all specified widths.
+
+Fix all runtime errors, broken routes, missing keys, undefined values, layout issues and console errors.
+
+Do not leave dead buttons or decorative controls that appear functional but do nothing.
+
+Where a feature requires an external integration, provide a clean integration-ready structure and a clearly explained placeholder state.
+
+---
+
+24. FINAL DESIGN QUALITY
+
+The final website must feel like a real luxury fine jewellery brand, not a generic AI-generated template.
+
+Prioritise:
+
+- Exceptional visual hierarchy.
+- Beautiful editorial imagery.
+- Refined typography.
+- Premium product presentation.
+- Consistent spacing.
+- Elegant interactions.
+- Clear shopping journeys.
+- Trustworthy product information.
+- Smooth mobile navigation.
+- Professional e-commerce layouts.
+
+Make the homepage visually impressive from the first screen while ensuring the rest of the website is equally polished.
+
+Do not omit any of the 13 requested homepage sections or the supporting e-commerce pages.
+
+Do not stop after generating the homepage. Implement the complete website structure and all described interactive functionality.
+
+FINAL EXECUTION INSTRUCTION
+
+Start by building the complete RichieGold&Diamonds website in Google AI Studio Build mode.
+
+First establish the project architecture, central product data and business configuration. Then implement the complete responsive interface, routing, collection pages, product pages, shopping features, and supporting sections.
+
+Use sensible design decisions without repeatedly asking for clarification.
+
+Use clearly labelled editable placeholders for information that has not yet been provided.
+
+After implementation, run through the complete quality-assurance checklist, fix errors, and ensure the website works properly in Google AI Studio Live Preview on both mobile and desktop.
+
+The final deliverable must be a complete, elegant, high-performance, fully responsive luxury jewellery e-commerce web application for RichieGold&Diamonds.

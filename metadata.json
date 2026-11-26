@@ -1,0 +1,8 @@
+{
+  "name": "RichieGold&Diamonds",
+  "description": "Luxury fine jewellery and natural & lab-grown diamond boutique in Dubai, United Arab Emirates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
